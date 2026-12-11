@@ -18,10 +18,501 @@
     "borsa i̇stanbul’dan güvenlik iddialarına ilişkin açıklama - bigpara": 1793371138
   },
   "movers_cache": {
-    "ts": 0,
-    "data": null
+    "ts": 1796973469,
+    "data": [
+      {
+        "symbol": "AEFES.IS",
+        "price": 15.35,
+        "change_pct": 3.65,
+        "vol_ratio": 0.04,
+        "score": 3.66
+      },
+      {
+        "symbol": "AGHOL.IS",
+        "price": 23.76,
+        "change_pct": 1.97,
+        "vol_ratio": 0.02,
+        "score": 1.98
+      },
+      {
+        "symbol": "AKBNK.IS",
+        "price": 55.75,
+        "change_pct": -0.89,
+        "vol_ratio": 0.03,
+        "score": -0.88
+      },
+      {
+        "symbol": "AKSA.IS",
+        "price": 10.08,
+        "change_pct": -1.95,
+        "vol_ratio": 0.02,
+        "score": -1.94
+      },
+      {
+        "symbol": "ALARK.IS",
+        "price": 101.5,
+        "change_pct": -2.22,
+        "vol_ratio": 0.03,
+        "score": -2.21
+      },
+      {
+        "symbol": "ARCLK.IS",
+        "price": 58.05,
+        "change_pct": -1.02,
+        "vol_ratio": 0.06,
+        "score": -1.0
+      },
+      {
+        "symbol": "ASELS.IS",
+        "price": 345.0,
+        "change_pct": -1.43,
+        "vol_ratio": 0.05,
+        "score": -1.41
+      },
+      {
+        "symbol": "ASTOR.IS",
+        "price": 154.5,
+        "change_pct": -4.28,
+        "vol_ratio": 0.06,
+        "score": -4.26
+      },
+      {
+        "symbol": "BIMAS.IS",
+        "price": 373.25,
+        "change_pct": -1.06,
+        "vol_ratio": 0.04,
+        "score": -1.05
+      },
+      {
+        "symbol": "BRISA.IS",
+        "price": 68.05,
+        "change_pct": -0.66,
+        "vol_ratio": 0.02,
+        "score": -0.65
+      },
+      {
+        "symbol": "CCOLA.IS",
+        "price": 77.6,
+        "change_pct": 1.04,
+        "vol_ratio": 0.02,
+        "score": 1.05
+      },
+      {
+        "symbol": "CIMSA.IS",
+        "price": 39.6,
+        "change_pct": 0.1,
+        "vol_ratio": 0.05,
+        "score": 0.12
+      },
+      {
+        "symbol": "DOAS.IS",
+        "price": 105.7,
+        "change_pct": -0.38,
+        "vol_ratio": 0.08,
+        "score": -0.35
+      },
+      {
+        "symbol": "EKGYO.IS",
+        "price": 14.73,
+        "change_pct": -0.67,
+        "vol_ratio": 0.05,
+        "score": -0.66
+      },
+      {
+        "symbol": "ENJSA.IS",
+        "price": 100.7,
+        "change_pct": -0.1,
+        "vol_ratio": 0.04,
+        "score": -0.08
+      },
+      {
+        "symbol": "EREGL.IS",
+        "price": 30.4,
+        "change_pct": -1.55,
+        "vol_ratio": 0.04,
+        "score": -1.54
+      },
+      {
+        "symbol": "FROTO.IS",
+        "price": 61.4,
+        "change_pct": -3.0,
+        "vol_ratio": 0.06,
+        "score": -2.98
+      },
+      {
+        "symbol": "GARAN.IS",
+        "price": 136.5,
+        "change_pct": 0.15,
+        "vol_ratio": 0.06,
+        "score": 0.17
+      },
+      {
+        "symbol": "GUBRF.IS",
+        "price": 273.75,
+        "change_pct": -2.93,
+        "vol_ratio": 0.05,
+        "score": -2.91
+      },
+      {
+        "symbol": "HEKTS.IS",
+        "price": 1.42,
+        "change_pct": -0.7,
+        "vol_ratio": 0.07,
+        "score": -0.67
+      },
+      {
+        "symbol": "ISCTR.IS",
+        "price": 11.16,
+        "change_pct": -0.53,
+        "vol_ratio": 0.03,
+        "score": -0.52
+      },
+      {
+        "symbol": "KARSN.IS",
+        "price": 6.35,
+        "change_pct": -0.78,
+        "vol_ratio": 0.06,
+        "score": -0.76
+      },
+      {
+        "symbol": "KCHOL.IS",
+        "price": 181.0,
+        "change_pct": -0.44,
+        "vol_ratio": 0.06,
+        "score": -0.42
+      },
+      {
+        "symbol": "MAVI.IS",
+        "price": 26.5,
+        "change_pct": -12.25,
+        "vol_ratio": 0.22,
+        "score": -12.18
+      },
+      {
+        "symbol": "MGROS.IS",
+        "price": 398.0,
+        "change_pct": 0.89,
+        "vol_ratio": 0.04,
+        "score": 0.9
+      },
+      {
+        "symbol": "ODAS.IS",
+        "price": 3.48,
+        "change_pct": -3.6,
+        "vol_ratio": 0.04,
+        "score": -3.59
+      },
+      {
+        "symbol": "OYAKC.IS",
+        "price": 16.65,
+        "change_pct": -1.89,
+        "vol_ratio": 0.04,
+        "score": -1.87
+      },
+      {
+        "symbol": "PETKM.IS",
+        "price": 14.28,
+        "change_pct": -1.31,
+        "vol_ratio": 0.09,
+        "score": -1.28
+      },
+      {
+        "symbol": "PGSUS.IS",
+        "price": 151.3,
+        "change_pct": 3.49,
+        "vol_ratio": 0.11,
+        "score": 3.53
+      },
+      {
+        "symbol": "SAHOL.IS",
+        "price": 73.15,
+        "change_pct": -0.61,
+        "vol_ratio": 0.04,
+        "score": -0.6
+      },
+      {
+        "symbol": "SASA.IS",
+        "price": 1.29,
+        "change_pct": -0.77,
+        "vol_ratio": 0.23,
+        "score": -0.69
+      },
+      {
+        "symbol": "SISE.IS",
+        "price": 29.82,
+        "change_pct": -0.4,
+        "vol_ratio": 0.07,
+        "score": -0.38
+      },
+      {
+        "symbol": "SKBNK.IS",
+        "price": 2.9,
+        "change_pct": 0.0,
+        "vol_ratio": 0.04,
+        "score": 0.01
+      },
+      {
+        "symbol": "SMRTG.IS",
+        "price": 3.27,
+        "change_pct": -3.54,
+        "vol_ratio": 0.02,
+        "score": -3.53
+      },
+      {
+        "symbol": "SOKM.IS",
+        "price": 34.68,
+        "change_pct": -0.74,
+        "vol_ratio": 0.06,
+        "score": -0.72
+      },
+      {
+        "symbol": "TAVHL.IS",
+        "price": 282.25,
+        "change_pct": 0.71,
+        "vol_ratio": 0.05,
+        "score": 0.73
+      },
+      {
+        "symbol": "TCELL.IS",
+        "price": 78.55,
+        "change_pct": 3.08,
+        "vol_ratio": 0.04,
+        "score": 3.1
+      },
+      {
+        "symbol": "THYAO.IS",
+        "price": 318.5,
+        "change_pct": 2.91,
+        "vol_ratio": 0.1,
+        "score": 2.94
+      },
+      {
+        "symbol": "TKFEN.IS",
+        "price": 182.9,
+        "change_pct": -0.92,
+        "vol_ratio": 0.03,
+        "score": -0.91
+      },
+      {
+        "symbol": "TTKOM.IS",
+        "price": 41.36,
+        "change_pct": 1.27,
+        "vol_ratio": 0.06,
+        "score": 1.29
+      },
+      {
+        "symbol": "TTRAK.IS",
+        "price": 306.75,
+        "change_pct": -0.24,
+        "vol_ratio": 0.15,
+        "score": -0.19
+      },
+      {
+        "symbol": "TUPRS.IS",
+        "price": 321.0,
+        "change_pct": -5.1,
+        "vol_ratio": 0.07,
+        "score": -5.07
+      },
+      {
+        "symbol": "ULKER.IS",
+        "price": 59.55,
+        "change_pct": -1.73,
+        "vol_ratio": 0.07,
+        "score": -1.71
+      },
+      {
+        "symbol": "VAKBN.IS",
+        "price": 28.54,
+        "change_pct": -0.35,
+        "vol_ratio": 0.08,
+        "score": -0.32
+      },
+      {
+        "symbol": "VESBE.IS",
+        "price": 3.11,
+        "change_pct": 0.65,
+        "vol_ratio": 0.05,
+        "score": 0.66
+      },
+      {
+        "symbol": "VESTL.IS",
+        "price": 11.72,
+        "change_pct": 0.34,
+        "vol_ratio": 0.03,
+        "score": 0.35
+      },
+      {
+        "symbol": "YKBNK.IS",
+        "price": 31.3,
+        "change_pct": -0.95,
+        "vol_ratio": 0.05,
+        "score": -0.93
+      },
+      {
+        "symbol": "ZOREN.IS",
+        "price": 1.13,
+        "change_pct": -1.74,
+        "vol_ratio": 0.09,
+        "score": -1.71
+      },
+      {
+        "symbol": "ALFAS.IS",
+        "price": 19.82,
+        "change_pct": -3.22,
+        "vol_ratio": 0.04,
+        "score": -3.21
+      },
+      {
+        "symbol": "BRSAN.IS",
+        "price": 647.5,
+        "change_pct": -2.19,
+        "vol_ratio": 0.04,
+        "score": -2.17
+      },
+      {
+        "symbol": "OTKAR.IS",
+        "price": 291.25,
+        "change_pct": -0.77,
+        "vol_ratio": 0.06,
+        "score": -0.74
+      },
+      {
+        "symbol": "GESAN.IS",
+        "price": 26.86,
+        "change_pct": -4.55,
+        "vol_ratio": 0.04,
+        "score": -4.54
+      },
+      {
+        "symbol": "GWIND.IS",
+        "price": 16.97,
+        "change_pct": -0.64,
+        "vol_ratio": 0.06,
+        "score": -0.62
+      },
+      {
+        "symbol": "KONTR.IS",
+        "price": 1.68,
+        "change_pct": -2.89,
+        "vol_ratio": 0.06,
+        "score": -2.87
+      },
+      {
+        "symbol": "MIATK.IS",
+        "price": 21.62,
+        "change_pct": 1.03,
+        "vol_ratio": 0.05,
+        "score": 1.05
+      },
+      {
+        "symbol": "NTHOL.IS",
+        "price": 28.76,
+        "change_pct": 0.07,
+        "vol_ratio": 0.02,
+        "score": 0.08
+      },
+      {
+        "symbol": "QUAGR.IS",
+        "price": 1.52,
+        "change_pct": -1.94,
+        "vol_ratio": 0.04,
+        "score": -1.92
+      },
+      {
+        "symbol": "ULUUN.IS",
+        "price": 5.03,
+        "change_pct": -1.57,
+        "vol_ratio": 0.02,
+        "score": -1.56
+      },
+      {
+        "symbol": "AKFYE.IS",
+        "price": 2.6,
+        "change_pct": -0.76,
+        "vol_ratio": 0.04,
+        "score": -0.75
+      },
+      {
+        "symbol": "ECILC.IS",
+        "price": 45.58,
+        "change_pct": -1.13,
+        "vol_ratio": 0.08,
+        "score": -1.1
+      },
+      {
+        "symbol": "GENTS.IS",
+        "price": 2.6,
+        "change_pct": -2.62,
+        "vol_ratio": 0.06,
+        "score": -2.6
+      },
+      {
+        "symbol": "ISDMR.IS",
+        "price": 50.85,
+        "change_pct": -0.59,
+        "vol_ratio": 0.03,
+        "score": -0.58
+      },
+      {
+        "symbol": "TUKAS.IS",
+        "price": 1.8,
+        "change_pct": -1.64,
+        "vol_ratio": 0.08,
+        "score": -1.61
+      },
+      {
+        "symbol": "POLTK.IS",
+        "price": 2160.0,
+        "change_pct": -4.21,
+        "vol_ratio": 0.05,
+        "score": -4.2
+      },
+      {
+        "symbol": "RALYH.IS",
+        "price": 4.2,
+        "change_pct": 0.0,
+        "vol_ratio": 0.11,
+        "score": 0.04
+      },
+      {
+        "symbol": "OTTO.IS",
+        "price": 73.9,
+        "change_pct": -2.12,
+        "vol_ratio": 0.02,
+        "score": -2.11
+      },
+      {
+        "symbol": "SELEC.IS",
+        "price": 91.35,
+        "change_pct": 8.23,
+        "vol_ratio": 0.08,
+        "score": 8.26
+      }
+    ]
   },
-  "alerts": {},
+  "alerts": {
+    "AEFES.IS": 1796973472,
+    "ALARK.IS": 1796973472,
+    "ASTOR.IS": 1796973472,
+    "FROTO.IS": 1796973472,
+    "GUBRF.IS": 1796973472,
+    "MAVI.IS": 1796973472,
+    "ODAS.IS": 1796973472,
+    "PGSUS.IS": 1796973472,
+    "SMRTG.IS": 1796973472,
+    "TCELL.IS": 1796973472,
+    "THYAO.IS": 1796973472,
+    "TUPRS.IS": 1796973472,
+    "ALFAS.IS": 1796973472,
+    "BRSAN.IS": 1796973472,
+    "GESAN.IS": 1796973472,
+    "KONTR.IS": 1796973472,
+    "GENTS.IS": 1796973472,
+    "POLTK.IS": 1796973472,
+    "OTTO.IS": 1796973472,
+    "SELEC.IS": 1796973472
+  },
   "eod_sent_day": "",
   "p1": {
     "symbols": [],
